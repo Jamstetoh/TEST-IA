@@ -1,0 +1,20 @@
+Objectif du projet
+Comparer les capacités de plusieurs IA en programmation. Chacune reçoit exactement le même prompt, en une seule fois : créer « Space Survivor », un jeu web complet dans un seul fichier index.html (HTML5, CSS et JavaScript, canvas 2D). Le jeu doit fonctionner hors ligne, sans bibliothèque externe. Les graphismes et les sons sont générés par code.
+
+Le but est de déterminer quelle IA livre le meilleur résultat. On le juge sur la même grille de 5 critères, notés de 1 à 5 (total sur 25) :
+
+Se lance sans erreur.
+
+Fonctionnalités demandées.
+
+Plaisir de jeu.
+
+Visuel et sons.
+
+Fluidité et absence de bugs.
+
+Contexte
+L'idée est née d'un débat sur les meilleures IA. Elle remplace les opinions par un test objectif, avec les mêmes conditions pour tous : même prompt, même navigateur, même grille de notation.
+
+Résultat attendu
+À la fin, on obtient un classement des IA et des observations sur leurs forces et leurs faiblesses. Chacun peut aussi jouer aux jeux produits et se faire son propre avis.
